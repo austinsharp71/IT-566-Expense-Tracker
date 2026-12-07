@@ -1,0 +1,6 @@
+.venv/
+Pipfile.lock
+__pycache__/
+.pytest_cache/
+data/
+database/logs/
