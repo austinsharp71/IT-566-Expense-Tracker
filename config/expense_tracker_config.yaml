@@ -1,0 +1,8 @@
+# Expense Tracker configuration file
+
+database:
+  host: localhost
+  port: 3306
+  user: expense_tracker_user
+  database: expense_tracker
+  use_pure: true
